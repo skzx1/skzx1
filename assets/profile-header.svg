@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title">
+  <title id="title">Frong — Full-stack development</title>
+  <style>
+    .wave-near { animation: tide 9s ease-in-out infinite; }
+    .wave-far { animation: tide 12s -4s ease-in-out infinite reverse; }
+    .beacon { animation: glow 5s ease-in-out infinite; }
+    .beacon-late { animation-delay: -2s; }
+    .beacon-last { animation-delay: -3.5s; }
+    @keyframes tide {
+      0%, 100% { transform: translate(-35px, 4px); }
+      50% { transform: translate(38px, -7px); }
+    }
+    @keyframes glow { 0%, 100% { opacity: 0.28; } 50% { opacity: 0.95; } }
+    @media (prefers-reduced-motion: reduce) { .wave-near, .wave-far, .beacon { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.65" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8B949E" opacity="0.18"/>
+    </pattern>
+    <clipPath id="shape"><rect width="1200" height="236" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="1200" height="236" fill="url(#night)"/>
+    <rect width="1200" height="236" fill="url(#dots)"/>
+    <path class="wave-far" d="M-100 219C148 173 280 175 462 192C650 210 781 239 989 211C1090 198 1190 176 1300 174V275H-100Z" fill="#7B542F" opacity="0.32"/>
+    <path class="wave-near" d="M-100 229C148 194 293 181 459 201C653 224 786 250 985 223C1085 209 1185 194 1300 187" fill="none" stroke="#B6771D" stroke-width="2" opacity="0.92"/>
+    <g fill="#FF9D00" opacity="0.86">
+      <circle class="beacon" cx="144" cy="83" r="3.4"/>
+      <circle class="beacon beacon-late" cx="1036" cy="71" r="2.7"/>
+      <circle class="beacon beacon-last" cx="1081" cy="132" r="3.4"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="23.25" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <text x="600" y="59" text-anchor="middle" fill="#FFCF71" font-family="Consolas, monospace" font-size="22">@skzx1</text>
+  <text x="600" y="123" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">Frong</text>
+  <text x="600" y="167" text-anchor="middle" fill="#B1BAC4" font-family="Segoe UI, Arial, sans-serif" font-size="25">Full-stack development</text>
+</svg>
