@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="52" viewBox="0 0 352 52" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm skzx1.</title>
+  <style>
+    .type, .cursor { animation-duration: 9s; animation-timing-function: steps(10, end); animation-iteration-count: infinite; }
+    .type { transform-origin: 132px 0; animation-name: type; }
+    .cursor { animation-name: advance; }
+    .cursor line { animation: blink 1.4s ease-in-out infinite; }
+    @keyframes type { 0%, 5% { transform: scaleX(0); } 26%, 100% { transform: scaleX(1); } }
+    @keyframes advance { 0%, 5% { transform: translateX(0); } 26%, 100% { transform: translateX(144px); } }
+    @keyframes blink { 0%, 100% { opacity: 0.38; } 55% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .type { animation: none; } .cursor { display: none; } }
+  </style>
+  <defs><clipPath id="typing"><rect class="type" x="132" y="7" width="145" height="38"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="351" height="51" rx="13" fill="#161B22" stroke="#30363D"/>
+  <g fill="#E6EDF3" font-family="Consolas, Courier New, monospace" font-size="24">
+    <text x="75" y="34">Hi,</text>
+    <text x="132" y="34" textLength="144" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">I'm skzx1.</text>
+  </g>
+  <g class="cursor"><line x1="132" y1="16" x2="132" y2="37" stroke="#FFCF71" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
