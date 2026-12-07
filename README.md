@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" alt="Frong (@skzx1), Full-stack development" width="100%" />
+  <img src="./assets/profile-header.gif" alt="Frong (@skzx1), Full-stack development" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/greeting.svg" alt="Hi, I'm skzx1." width="352" height="52" />
+  <img src="./assets/greeting.gif" alt="Hi, I'm skzx1." width="352" height="52" />
 </p>
 
 <h2 align="center"><img src="./assets/section-about.svg" alt="" width="24" height="24" /> About me</h2>
